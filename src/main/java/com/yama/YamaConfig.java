@@ -7,7 +7,7 @@ public interface YamaConfig extends Config
 {
     @Range(
             min = 0,
-            max = 150
+            max = 100
     )
     @Units(Units.PERCENT)
     @ConfigItem(
